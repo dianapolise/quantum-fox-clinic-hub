@@ -1,0 +1,33 @@
+# Local secrets and private exports
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*service-account*.json
+secrets/
+private/
+exports/
+*.csv
+*.xlsx
+*.ods
+
+# Generated files and local settings
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+*.log
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

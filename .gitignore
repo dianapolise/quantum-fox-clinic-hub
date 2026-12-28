@@ -31,3 +31,19 @@ coverage/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Local screenshots and browser reports
+screenshots/
+test-results/
+playwright-report/
+Screenshot*.png
+screenshot-*.png
+
+# Temporary files and editor backups
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+tmp/
+temp/
